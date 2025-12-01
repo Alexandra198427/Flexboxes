@@ -1,0 +1,11 @@
+.header{
+    text-align: center;
+    padding: 20px;
+}
+
+body{
+    font-family: 'Times New Roman', Times, serif;
+    color:aliceblue;
+    background-color: navy;
+    margin: 0;
+}
