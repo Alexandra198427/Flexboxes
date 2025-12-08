@@ -9,3 +9,34 @@ body{
     background-color: navy;
     margin: 0;
 }
+
+.outer-container{
+    display:flex;
+    flex-wrap: wrap;
+    padding: 0 4px;
+}
+
+.inner{
+    flex: 25%;
+    max-width: 33%;
+    padding: 0 0px;
+}
+
+.inner img{
+    margin-top: 8px;
+    width: 100%;
+}
+
+@media screen and (max-width: 800px) {
+    .inner{
+        flex: 50%;
+        max-width: 50%;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .inner{
+        flex: 100%;
+        max-width: 100%;
+    }
+}
